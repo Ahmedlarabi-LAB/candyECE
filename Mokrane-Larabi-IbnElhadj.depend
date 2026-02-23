@@ -1,0 +1,27 @@
+# depslib dependency file v1.0
+1734309623 source:d:\maria\projet\mokrane-larabi-ibnelhadj\main.c
+	"Game.h"
+
+1734309560 d:\maria\projet\mokrane-larabi-ibnelhadj\game.h
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<windows.h>
+	<ctype.h>
+
+1734298985 source:d:\maria\projet\mokrane-larabi-ibnelhadj\niveaux.c
+	"Game.h"
+
+1734429706 source:c:\users\ahmed\documents\mokrane-larabi-ibnelhadj[1]\mokrane-larabi-ibnelhadj\mokrane-larabi-ibnelhadj\main.c
+	"Game.h"
+
+1734429706 c:\users\ahmed\documents\mokrane-larabi-ibnelhadj[1]\mokrane-larabi-ibnelhadj\mokrane-larabi-ibnelhadj\game.h
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<windows.h>
+	<ctype.h>
+
+1734431175 source:c:\users\ahmed\documents\mokrane-larabi-ibnelhadj[1]\mokrane-larabi-ibnelhadj\mokrane-larabi-ibnelhadj\niveaux.c
+	"Game.h"
+
